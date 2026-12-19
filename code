@@ -1,0 +1,7 @@
+name = "storm"
+speak = "oh... what is it?"
+print:(name + speak) 
+print:(name + "boom!") 
+print:(name + " and... we're I am?"
+go = *going*
+print:(name + "what is this place?" + go) 
